@@ -1,0 +1,6 @@
+{
+  "brand": "Agent Security",
+  "cli": "agent-security",
+  "pkg": "@codewithjuber/agent-security",
+  "home": "~/.agent-security"
+}

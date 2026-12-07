@@ -1,0 +1,86 @@
+{
+  "name": "@codewithjuber/agent-security",
+  "version": "0.1.0",
+  "description": "Security checks for AI coding agents: vet a skill or MCP config before installing it, audit the agent configuration you already run with, check a build or publish folder for leaked source and secrets before release, and rank SARIF or JSON findings. A command line and a library. Zero dependencies.",
+  "keywords": [
+    "security",
+    "mcp",
+    "skills",
+    "claude-code",
+    "prompt-injection",
+    "secrets",
+    "sarif",
+    "release",
+    "source-maps",
+    "cli",
+    "zero-dependency"
+  ],
+  "type": "module",
+  "exports": {
+    "./skillgate": "./src/skillgate.js",
+    "./config-audit": "./src/config_audit.js",
+    "./release-check": "./src/release_check.js",
+    "./scanner-reports": "./src/scanner_reports.js",
+    "./secrets": "./src/secrets.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "agent-security": "bin.js"
+  },
+  "files": [
+    ".claude-plugin/plugin.json",
+    "bin.js",
+    "brand.json",
+    "skills/agent-security/SKILL.md",
+    "src/brand.js",
+    "src/clean_text.js",
+    "src/cli/args.js",
+    "src/cli/config_audit.js",
+    "src/cli/help_render.js",
+    "src/cli/release_check.js",
+    "src/cli/scan.js",
+    "src/cli/vuln_rank.js",
+    "src/command_help.js",
+    "src/commands.js",
+    "src/commands_release_check.js",
+    "src/commands_scan.js",
+    "src/commands_vuln_rank.js",
+    "src/config_audit.js",
+    "src/fmt.js",
+    "src/injection.js",
+    "src/jsonc.js",
+    "src/math.js",
+    "src/mathcore/vulnrank.js",
+    "src/posix_path.js",
+    "src/private_paths.js",
+    "src/release_check.js",
+    "src/scanner_reports.js",
+    "src/scanners.js",
+    "src/secrets.js",
+    "src/skillgate.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/config_audit.test.js test/config_audit_instructions.test.js test/release_check.test.js test/secrets.test.js test/security_cli.test.js test/skillgate.test.js"
+  },
+  "author": "CodeWithJuber",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeWithJuber/agent-security.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeWithJuber/agent-security/issues"
+  },
+  "homepage": "https://github.com/CodeWithJuber/agent-security#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "forgekit": {
+    "commit": "ac976a67559bd8fa1df297cd133135462f857c40",
+    "treeHash": "426e4ee44dde2fe4edee2dcd7f2227c9d9146b3c874a3275ff14ceffff860711"
+  }
+}

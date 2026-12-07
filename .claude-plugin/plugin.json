@@ -1,0 +1,24 @@
+{
+  "name": "agent-security",
+  "version": "0.1.0",
+  "description": "Security checks for AI coding agents: vet a skill or MCP config before installing it, audit the agent configuration you already run with, check a build or publish folder for leaked source and secrets before release, and rank SARIF or JSON findings. A command line and a library. Zero dependencies.",
+  "author": {
+    "name": "CodeWithJuber"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/CodeWithJuber/agent-security",
+  "homepage": "https://github.com/CodeWithJuber/agent-security#readme",
+  "keywords": [
+    "security",
+    "mcp",
+    "skills",
+    "claude-code",
+    "prompt-injection",
+    "secrets",
+    "sarif",
+    "release",
+    "source-maps",
+    "cli",
+    "zero-dependency"
+  ]
+}
